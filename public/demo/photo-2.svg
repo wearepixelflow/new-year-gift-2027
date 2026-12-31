@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e59a6a"/>
+      <stop offset="48%" stop-color="#f6cfa0"/>
+      <stop offset="100%" stop-color="#6b3228"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <circle cx="400" cy="360" r="145" fill="#fff2d2" opacity="0.88"/>
+  <path d="M0 530 Q180 470 360 520 T800 495 L800 800 L0 800 Z" fill="#431c1a"/>
+  <path d="M0 580 Q240 535 500 590 T800 560 L800 800 L0 800 Z" fill="#2c1010"/>
+  <rect x="275" y="420" width="90" height="105" rx="18" fill="#fbf0de"/>
+  <path d="M365 445 C405 445 405 495 365 495" fill="none" stroke="#fbf0de" stroke-width="12"/>
+  <rect x="420" y="438" width="84" height="90" rx="18" fill="#f3dfc0"/>
+  <path d="M504 460 C538 460 538 504 504 504" fill="none" stroke="#f3dfc0" stroke-width="11"/>
+  <path d="M305 395 Q292 365 308 338" fill="none" stroke="#fff4e0" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M335 392 Q322 360 338 332" fill="none" stroke="#fff4e0" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <text x="400" y="698" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="38" fill="#fbf0de" opacity="0.9">golden hour coffee · 02</text>
+</svg>

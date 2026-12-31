@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d3247"/>
+      <stop offset="52%" stop-color="#5d7284"/>
+      <stop offset="100%" stop-color="#d5a17d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="585" cy="215" r="78" fill="#fbe9cf" opacity="0.9"/>
+  <path d="M0 440 Q220 350 450 430 T800 390 L800 560 L0 560 Z" fill="#233747"/>
+  <rect x="0" y="540" width="800" height="260" fill="#17242e"/>
+  <path d="M0 595 L800 595" stroke="#fbf0de" stroke-width="5" stroke-dasharray="34 28" opacity="0.45"/>
+  <circle cx="155" cy="145" r="3" fill="#fff4e0"/><circle cx="240" cy="95" r="4" fill="#fff4e0"/>
+  <circle cx="330" cy="175" r="3" fill="#fff4e0"/><circle cx="440" cy="110" r="3" fill="#fff4e0"/>
+  <circle cx="710" cy="120" r="4" fill="#fff4e0"/><circle cx="85" cy="240" r="3" fill="#fff4e0"/>
+  <text x="400" y="700" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="38" fill="#fbf0de" opacity="0.92">coastal ride · 04</text>
+</svg>

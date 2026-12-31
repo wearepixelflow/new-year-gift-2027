@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3c1519"/>
+      <stop offset="100%" stop-color="#8d3f44"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="245" fill="#f9e6cf" opacity="0.1"/>
+  <g transform="translate(400 390)">
+    <path d="M-12 0 L-85 -140 M12 0 L85 -130 M0 0 L0 -175 M-8 0 L-130 -60 M8 0 L135 -55" stroke="#85a27d" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="-85" cy="-145" r="46" fill="#f6c7b6"/>
+    <circle cx="-85" cy="-145" r="17" fill="#e98f7a"/>
+    <circle cx="88" cy="-138" r="42" fill="#fbf0de"/>
+    <circle cx="88" cy="-138" r="15" fill="#dfae6a"/>
+    <circle cx="0" cy="-185" r="54" fill="#ea9ca0"/>
+    <circle cx="0" cy="-185" r="20" fill="#fbf0de"/>
+    <circle cx="-132" cy="-70" r="38" fill="#fbe2d0"/>
+    <circle cx="135" cy="-65" r="40" fill="#f4b6a4"/>
+    <polygon points="-92,-12 92,-12 46,195 -46,195" fill="#efe0c6"/>
+    <path d="M-64 78 Q0 105 64 78" fill="none" stroke="#8f2930" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="0" cy="88" r="14" fill="#8f2930"/>
+  </g>
+  <text x="400" y="700" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="38" fill="#fbf0de" opacity="0.92">tuesday flowers · 03</text>
+</svg>

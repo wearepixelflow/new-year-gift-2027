@@ -1,0 +1,7 @@
+# Data & local uploads generated during local development
+.data/
+public/uploads/
+.env.local
+.env
+node_modules/
+.next/
